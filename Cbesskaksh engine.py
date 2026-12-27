@@ -169,7 +169,7 @@ def moveit(move):
             
 
 
-
+#to print the board on the terminal
 def PrintBoard():
     for Row in range(9):
         for Column in range(9):
