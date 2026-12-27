@@ -55,6 +55,12 @@ for Column in range(1,9):
 
 #end
 
+def PrintBoard():
+    for Row in range(9):
+        for Column in range(9):
+            print(Board[Row][Column], end="\t")
+        print()
+
 """
 this is for chess piece moveement
 i'm starting to do the standard algebraic notations for the piece movement
