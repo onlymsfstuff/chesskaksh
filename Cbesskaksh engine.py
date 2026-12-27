@@ -58,6 +58,8 @@ for Column in range(1,9):
 #end
 
 # time to make a dictionary for every location on the board
+# corresponds to the array locationsd
+# eg. for location "g6" it would point to Board[2][7]
 BoardLocations = {
     #;etters
     "a":1,
